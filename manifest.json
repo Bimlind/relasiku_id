@@ -1,0 +1,292 @@
+{
+  "__vite-browser-external": {
+    "file": "assets/__vite-browser-external-BIHI7g3E.js",
+    "name": "__vite-browser-external",
+    "src": "__vite-browser-external",
+    "isDynamicEntry": true
+  },
+  "node_modules/canvg/lib/index.es.js": {
+    "file": "assets/index.es-CWL3n4J8.js",
+    "name": "index.es",
+    "src": "node_modules/canvg/lib/index.es.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "resources/js/app.js"
+    ]
+  },
+  "node_modules/dompurify/dist/purify.es.js": {
+    "file": "assets/purify.es-C_uT9hQ1.js",
+    "name": "purify.es",
+    "src": "node_modules/dompurify/dist/purify.es.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/html2canvas/dist/html2canvas.esm.js": {
+    "file": "assets/html2canvas.esm-QH1iLAAe.js",
+    "name": "html2canvas.esm",
+    "src": "node_modules/html2canvas/dist/html2canvas.esm.js",
+    "isDynamicEntry": true
+  },
+  "resources/assets/brand/logo.svg": {
+    "file": "assets/logo-DYqwTMFZ.svg",
+    "src": "resources/assets/brand/logo.svg"
+  },
+  "resources/assets/brand/relasiku.svg": {
+    "file": "assets/relasiku-DZyNA8q6.svg",
+    "src": "resources/assets/brand/relasiku.svg"
+  },
+  "resources/assets/font/NotoSerif/NotoSerif-VariableFont_wdth,wght.ttf": {
+    "file": "assets/NotoSerif-VariableFont_wdth_wght-Dh5ICAPK.ttf",
+    "src": "resources/assets/font/NotoSerif/NotoSerif-VariableFont_wdth,wght.ttf"
+  },
+  "resources/assets/font/PlusJakartaSans/static/PlusJakartaSans-Medium.ttf": {
+    "file": "assets/PlusJakartaSans-Medium-BWT6vWE5.ttf",
+    "src": "resources/assets/font/PlusJakartaSans/static/PlusJakartaSans-Medium.ttf"
+  },
+  "resources/assets/font/Poppins/Poppins-Regular.ttf": {
+    "file": "assets/Poppins-Regular-CTKNfV9P.ttf",
+    "src": "resources/assets/font/Poppins/Poppins-Regular.ttf"
+  },
+  "resources/assets/img/about_us/Co-Founder.jpg": {
+    "file": "assets/Co-Founder-NxpLUm5t.jpg",
+    "src": "resources/assets/img/about_us/Co-Founder.jpg"
+  },
+  "resources/assets/img/about_us/Founder.jpg": {
+    "file": "assets/Founder-DrYIVtZ_.jpg",
+    "src": "resources/assets/img/about_us/Founder.jpg"
+  },
+  "resources/assets/img/about_us/about-us2.png": {
+    "file": "assets/about-us2-B0EcV-QV.png",
+    "src": "resources/assets/img/about_us/about-us2.png"
+  },
+  "resources/assets/img/google.png": {
+    "file": "assets/google-BHN4xTrr.png",
+    "src": "resources/assets/img/google.png"
+  },
+  "resources/assets/img/home/AcceptanceCommitmentTherapy.png": {
+    "file": "assets/AcceptanceCommitmentTherapy-B7Yjhw0v.png",
+    "src": "resources/assets/img/home/AcceptanceCommitmentTherapy.png"
+  },
+  "resources/assets/img/home/Asesmen.png": {
+    "file": "assets/Asesmen-37o3pXdl.png",
+    "src": "resources/assets/img/home/Asesmen.png"
+  },
+  "resources/assets/img/home/Brainspotting.png": {
+    "file": "assets/Brainspotting-CrRPp0hn.png",
+    "src": "resources/assets/img/home/Brainspotting.png"
+  },
+  "resources/assets/img/home/CognitiveBehaviorTherapy.png": {
+    "file": "assets/CognitiveBehaviorTherapy-bRVqolWw.png",
+    "src": "resources/assets/img/home/CognitiveBehaviorTherapy.png"
+  },
+  "resources/assets/img/home/DialecticalBehaviorTherapyis.png": {
+    "file": "assets/DialecticalBehaviorTherapyis-wnUwPn29.png",
+    "src": "resources/assets/img/home/DialecticalBehaviorTherapyis.png"
+  },
+  "resources/assets/img/home/GottmanMethod.png": {
+    "file": "assets/GottmanMethod-JuVqYxSb.png",
+    "src": "resources/assets/img/home/GottmanMethod.png"
+  },
+  "resources/assets/img/home/Konseling Individu.jpg": {
+    "file": "assets/Konseling Individu-D5QZf20q.jpg",
+    "src": "resources/assets/img/home/Konseling Individu.jpg"
+  },
+  "resources/assets/img/home/Konseling Pasangan.jpg": {
+    "file": "assets/Konseling Pasangan-DnhulnVT.jpg",
+    "src": "resources/assets/img/home/Konseling Pasangan.jpg"
+  },
+  "resources/assets/img/home/Konseling.png": {
+    "file": "assets/Konseling-_I-cfOI2.png",
+    "src": "resources/assets/img/home/Konseling.png"
+  },
+  "resources/assets/img/home/Landing page image.png": {
+    "file": "assets/Landing page image-B30usDRH.png",
+    "src": "resources/assets/img/home/Landing page image.png"
+  },
+  "resources/assets/img/home/PsychodynamicTherapy.png": {
+    "file": "assets/PsychodynamicTherapy-CXoInmU2.png",
+    "src": "resources/assets/img/home/PsychodynamicTherapy.png"
+  },
+  "resources/assets/img/home/Ruang Konseling Lt1 2.jpg": {
+    "file": "assets/Ruang Konseling Lt1 2-Dihi8zfH.jpg",
+    "src": "resources/assets/img/home/Ruang Konseling Lt1 2.jpg"
+  },
+  "resources/assets/img/home/Ruang Konseling Lt1.jpg": {
+    "file": "assets/Ruang Konseling Lt1-Dc4Ktept.jpg",
+    "src": "resources/assets/img/home/Ruang Konseling Lt1.jpg"
+  },
+  "resources/assets/img/home/Ruang Konseling Lt2. 2.jpg": {
+    "file": "assets/Ruang Konseling Lt2. 2-BNRI4tcK.jpg",
+    "src": "resources/assets/img/home/Ruang Konseling Lt2. 2.jpg"
+  },
+  "resources/assets/img/home/Ruang Konseling Lt2.jpg": {
+    "file": "assets/Ruang Konseling Lt2-COL8apCH.jpg",
+    "src": "resources/assets/img/home/Ruang Konseling Lt2.jpg"
+  },
+  "resources/assets/img/home/Rumah Relasi.jpg": {
+    "file": "assets/Rumah Relasi-D2nqhI9l.jpg",
+    "src": "resources/assets/img/home/Rumah Relasi.jpg"
+  },
+  "resources/assets/img/home/Workbook.png": {
+    "file": "assets/Workbook-BM3hhCpp.png",
+    "src": "resources/assets/img/home/Workbook.png"
+  },
+  "resources/assets/img/home/love.png": {
+    "file": "assets/love-BHHi0oQw.png",
+    "src": "resources/assets/img/home/love.png"
+  },
+  "resources/assets/img/psikolog/Dewa Ayu Inten.png": {
+    "file": "assets/Dewa Ayu Inten-DkS6mxFX.png",
+    "src": "resources/assets/img/psikolog/Dewa Ayu Inten.png"
+  },
+  "resources/assets/img/psikolog/Mario Albert.png": {
+    "file": "assets/Mario Albert-C9GdnvG-.png",
+    "src": "resources/assets/img/psikolog/Mario Albert.png"
+  },
+  "resources/assets/img/psikolog/Noni.png": {
+    "file": "assets/Noni-h79MVqA7.png",
+    "src": "resources/assets/img/psikolog/Noni.png"
+  },
+  "resources/assets/img/psikolog/Novita Liesera.png": {
+    "file": "assets/Novita Liesera-BtlZJTcK.png",
+    "src": "resources/assets/img/psikolog/Novita Liesera.png"
+  },
+  "resources/assets/img/psikolog/Veronica Clarissa.png": {
+    "file": "assets/Veronica Clarissa-fGa5mPWl.png",
+    "src": "resources/assets/img/psikolog/Veronica Clarissa.png"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-cMbmLrjd.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "css": [
+      "assets/app-CkYJk0eu.css"
+    ],
+    "assets": [
+      "assets/Poppins-Regular-CTKNfV9P.ttf",
+      "assets/PlusJakartaSans-Medium-BWT6vWE5.ttf",
+      "assets/NotoSerif-VariableFont_wdth_wght-Dh5ICAPK.ttf",
+      "assets/fa-brands-400-Dn_1kIsy.woff2",
+      "assets/fa-brands-400-ZUlxGTsK.ttf",
+      "assets/fa-duotone-900-BEFiSvZ7.woff2",
+      "assets/fa-duotone-900-D6my5ErY.ttf",
+      "assets/fa-light-300-QetY8god.woff2",
+      "assets/fa-light-300-DiPozp2Z.ttf",
+      "assets/fa-regular-400-CLLCpA7e.woff2",
+      "assets/fa-regular-400-DHHvTs0m.ttf",
+      "assets/fa-solid-900-Bn3u-mvK.woff2",
+      "assets/fa-solid-900-DML4bNh5.ttf",
+      "assets/fa-thin-100-CRuFlDGY.woff2",
+      "assets/fa-thin-100-D7nOb2D8.ttf",
+      "assets/fa-v4compatibility-BriKkliF.woff2",
+      "assets/fa-v4compatibility-I24GHB8D.ttf"
+    ]
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-BhMaB9CV.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ],
+    "dynamicImports": [
+      "__vite-browser-external",
+      "__vite-browser-external",
+      "__vite-browser-external",
+      "__vite-browser-external",
+      "node_modules/html2canvas/dist/html2canvas.esm.js",
+      "node_modules/dompurify/dist/purify.es.js",
+      "node_modules/canvg/lib/index.es.js"
+    ],
+    "css": [
+      "assets/app-Dp_Wd4ka.css"
+    ],
+    "assets": [
+      "assets/Landing page image-B30usDRH.png",
+      "assets/love-BHHi0oQw.png",
+      "assets/relasiku-DZyNA8q6.svg",
+      "assets/logo-DYqwTMFZ.svg",
+      "assets/Dewa Ayu Inten-DkS6mxFX.png",
+      "assets/Mario Albert-C9GdnvG-.png",
+      "assets/Noni-h79MVqA7.png",
+      "assets/Novita Liesera-BtlZJTcK.png",
+      "assets/Veronica Clarissa-fGa5mPWl.png",
+      "assets/PsychodynamicTherapy-CXoInmU2.png",
+      "assets/CognitiveBehaviorTherapy-bRVqolWw.png",
+      "assets/AcceptanceCommitmentTherapy-B7Yjhw0v.png",
+      "assets/DialecticalBehaviorTherapyis-wnUwPn29.png",
+      "assets/GottmanMethod-JuVqYxSb.png",
+      "assets/Brainspotting-CrRPp0hn.png",
+      "assets/Asesmen-37o3pXdl.png",
+      "assets/Konseling-_I-cfOI2.png",
+      "assets/Workbook-BM3hhCpp.png",
+      "assets/Rumah Relasi-D2nqhI9l.jpg",
+      "assets/Ruang Konseling Lt2-COL8apCH.jpg",
+      "assets/Ruang Konseling Lt2. 2-BNRI4tcK.jpg",
+      "assets/Ruang Konseling Lt1-Dc4Ktept.jpg",
+      "assets/Ruang Konseling Lt1 2-Dihi8zfH.jpg",
+      "assets/google-BHN4xTrr.png",
+      "assets/about-us2-B0EcV-QV.png",
+      "assets/Founder-DrYIVtZ_.jpg",
+      "assets/Co-Founder-NxpLUm5t.jpg"
+    ]
+  },
+  "resources/webfonts/fa-brands-400.ttf": {
+    "file": "assets/fa-brands-400-ZUlxGTsK.ttf",
+    "src": "resources/webfonts/fa-brands-400.ttf"
+  },
+  "resources/webfonts/fa-brands-400.woff2": {
+    "file": "assets/fa-brands-400-Dn_1kIsy.woff2",
+    "src": "resources/webfonts/fa-brands-400.woff2"
+  },
+  "resources/webfonts/fa-duotone-900.ttf": {
+    "file": "assets/fa-duotone-900-D6my5ErY.ttf",
+    "src": "resources/webfonts/fa-duotone-900.ttf"
+  },
+  "resources/webfonts/fa-duotone-900.woff2": {
+    "file": "assets/fa-duotone-900-BEFiSvZ7.woff2",
+    "src": "resources/webfonts/fa-duotone-900.woff2"
+  },
+  "resources/webfonts/fa-light-300.ttf": {
+    "file": "assets/fa-light-300-DiPozp2Z.ttf",
+    "src": "resources/webfonts/fa-light-300.ttf"
+  },
+  "resources/webfonts/fa-light-300.woff2": {
+    "file": "assets/fa-light-300-QetY8god.woff2",
+    "src": "resources/webfonts/fa-light-300.woff2"
+  },
+  "resources/webfonts/fa-regular-400.ttf": {
+    "file": "assets/fa-regular-400-DHHvTs0m.ttf",
+    "src": "resources/webfonts/fa-regular-400.ttf"
+  },
+  "resources/webfonts/fa-regular-400.woff2": {
+    "file": "assets/fa-regular-400-CLLCpA7e.woff2",
+    "src": "resources/webfonts/fa-regular-400.woff2"
+  },
+  "resources/webfonts/fa-solid-900.ttf": {
+    "file": "assets/fa-solid-900-DML4bNh5.ttf",
+    "src": "resources/webfonts/fa-solid-900.ttf"
+  },
+  "resources/webfonts/fa-solid-900.woff2": {
+    "file": "assets/fa-solid-900-Bn3u-mvK.woff2",
+    "src": "resources/webfonts/fa-solid-900.woff2"
+  },
+  "resources/webfonts/fa-thin-100.ttf": {
+    "file": "assets/fa-thin-100-D7nOb2D8.ttf",
+    "src": "resources/webfonts/fa-thin-100.ttf"
+  },
+  "resources/webfonts/fa-thin-100.woff2": {
+    "file": "assets/fa-thin-100-CRuFlDGY.woff2",
+    "src": "resources/webfonts/fa-thin-100.woff2"
+  },
+  "resources/webfonts/fa-v4compatibility.ttf": {
+    "file": "assets/fa-v4compatibility-I24GHB8D.ttf",
+    "src": "resources/webfonts/fa-v4compatibility.ttf"
+  },
+  "resources/webfonts/fa-v4compatibility.woff2": {
+    "file": "assets/fa-v4compatibility-BriKkliF.woff2",
+    "src": "resources/webfonts/fa-v4compatibility.woff2"
+  }
+}
